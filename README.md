@@ -1,3 +1,1 @@
-This is freeCodeCamp certification project
-
-Adding this line for the sake of creating new commit
+This is freeCodeCamp certification project - https://www.freecodecamp.org/learn/relational-databases-v9/lab-periodic-table-database/lab-periodic-table-database
